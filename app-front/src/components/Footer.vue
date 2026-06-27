@@ -101,7 +101,7 @@ const isDisabled = computed(() => loadingState.isGeminiLoading);
           </li>
           <li class="footer__external-link-item">
             <a
-              href="https://blog.mikanbako.jp"
+              href="https://docs.mikanbako.jp"
               class="footer__external-link"
               :class="{ 'is-disabled': isDisabled }"
               target="_blank"
